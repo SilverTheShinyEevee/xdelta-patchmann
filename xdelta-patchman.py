@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """
 Xdelta Patch Manager - one file, fully interactive, no arguments needed.
 
@@ -121,7 +121,7 @@ PACKAGE_MANAGERS = {
         "admin": True,
         "refresh": ["apt-get", "update"],
         "install": ["apt-get", "install", "-y"],
-        "upgrade": ["apt-get", "install", "--only-upgrade", "-y"],
+        "upgrade": ["apt-get", "upgrade", "-y"],
     },
     "dnf": {
         "admin": True,
@@ -166,7 +166,7 @@ PACKAGE_MANAGERS = {
         "admin": False,
         "refresh": ["pkg", "update", "-y"],
         "install": ["pkg", "install", "-y"],
-        "upgrade": ["pkg", "install", "-y"],  # re-installing an installed package upgrades it
+        "upgrade": ["pkg", "upgrade", "-y"],
     },
     "choco": {
         "admin": False,
